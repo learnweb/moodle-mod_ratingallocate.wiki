@@ -1,3 +1,93 @@
+## v3.0-r1 (2016012701)
+
+### Technichal features
+
+* Events define fields mappings in order to be correctly restored (according to MDL-46455).
+* Removed unused event data.
+
+## v2.9-r3 (2016012101)
+
+### New features
+
+* The strategy settings are now displayed using javascript. In this way only the settings of the currently selected strategy are displayed. This makes the settings page much clearer.
+* The choice description is now part of the email, which informs a student about his allocation.
+
+### Layout features
+
+* Maximum number of students is now displayed in all strategies.
+* The ratable choices are displayed in the modules header at any time now.
+*Fixed a rendering bug in the manual allocation form for the rank strategy.
+
+### Technical features
+
+* Removed deprecation warning of get_all_allocations.
+* Fixed the ordering of the csv export.
+* Removed some unused functions.
+
+## v2.9-r2 (2015071401)
+
+* Marked as stable
+
+## v2.9-r1 (2015071301)
+
+### Technical features
+
+* Bug fix: Ratings for the strategy rank can now be edited.
+* Fixed test cases to run under moodle 2.9.0
+
+## v2.8-r3 (2015041301)
+
+### Technical features:
+
+* Fixed bug in update script.
+
+## v2.8-r2 (2015041301)
+
+### New Features:
+
+* The possibility is added to run the algorithm by the cron after the rating period. (Default is true)
+* Complete redesign of the teachers view. (Better guidance through the modules process)
+* Availiable spots are now shown in the rating view of the student.
+* The current occupancy of each choice is displayed in the "Ratings and Allocations" view.
+* Horizontal scrolling is now possible on very large "Ratings and Allocations".
+* Bug fix: Students can now cancle the editing of their rating.
+* Fixed lanugage issues.
+
+
+### Technical features:
+
+* Optimized some database queries
+
+## v2.8-r1 (2015031801)
+
+### New Features:
+
+* Randomized automatic distribution.
+* Fixed and added some labels and descriptions.
+* Fixed some issues with validation in the mod_form.
+* Default of individual labels is null =&gt; If nothing is entered the language specific defaults are used.
+* Fixed some tests to work under 2.8
+
+### Technical features:
+
+* Changed the structure of the form elements in mod_form (the array structure caused too many problems)
+## v2.7-r3 (2015021001)
+
+### New Features:
+
+* Notify users upon the pusblished distribution.
+* Create groups from the allocation.
+* Additional settings for strategies availiable (especially custom names for different options).
+* Cleaner layout of administration view.
+* Manual allocation with filters for users with no allocation but given rating and for all enrolled users.
+
+### Technical features:
+
+* Added several unit and behat tests.
+* Class representing database structure for typingsafe access of database fields.
+* Updated to new logging machanism.
+
+
 ## v2.7-r3 (2014092900)
 
 ### New Features:
