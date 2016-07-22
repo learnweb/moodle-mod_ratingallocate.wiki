@@ -1,12 +1,12 @@
-# v3.0-r1 (2016012701)
-
+## v3.0-r1 (2016012701)
+___
 ### Technichal features
 
 * Events define fields mappings in order to be correctly restored (according to MDL-46455).
 * Removed unused event data.
 
-# v2.9-r3 (2016012101)
-
+## v2.9-r3 (2016012101)
+___
 ### New features
 
 * The strategy settings are now displayed using javascript. In this way only the settings of the currently selected strategy are displayed. This makes the settings page much clearer.
