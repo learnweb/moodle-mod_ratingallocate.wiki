@@ -1,12 +1,14 @@
 ## v3.0-r1 (2016012701)
-___
+
 ### Technichal features
 
 * Events define fields mappings in order to be correctly restored (according to MDL-46455).
 * Removed unused event data.
 
-## v2.9-r3 (2016012101)
 ___
+
+## v2.9-r3 (2016012101)
+
 ### New features
 
 * The strategy settings are now displayed using javascript. In this way only the settings of the currently selected strategy are displayed. This makes the settings page much clearer.
@@ -24,9 +26,13 @@ ___
 * Fixed the ordering of the csv export.
 * Removed some unused functions.
 
+___
+
 ## v2.9-r2 (2015071401)
 
 * Marked as stable
+
+___
 
 ## v2.9-r1 (2015071301)
 
@@ -35,11 +41,15 @@ ___
 * Bug fix: Ratings for the strategy rank can now be edited.
 * Fixed test cases to run under moodle 2.9.0
 
+___
+
 ## v2.8-r3 (2015041301)
 
 ### Technical features:
 
 * Fixed bug in update script.
+
+___
 
 ## v2.8-r2 (2015041301)
 
@@ -58,6 +68,8 @@ ___
 
 * Optimized some database queries
 
+___
+
 ## v2.8-r1 (2015031801)
 
 ### New Features:
@@ -71,6 +83,9 @@ ___
 ### Technical features:
 
 * Changed the structure of the form elements in mod_form (the array structure caused too many problems)
+
+___
+
 ## v2.7-r3 (2015021001)
 
 ### New Features:
@@ -87,6 +102,7 @@ ___
 * Class representing database structure for typingsafe access of database fields.
 * Updated to new logging machanism.
 
+___
 
 ## v2.7-r3 (2014092900)
 
