@@ -1,11 +1,11 @@
-## v3.0-r1 (2016012701)
+# v3.0-r1 (2016012701)
 
 ### Technichal features
 
 * Events define fields mappings in order to be correctly restored (according to MDL-46455).
 * Removed unused event data.
 
-## v2.9-r3 (2016012101)
+# v2.9-r3 (2016012101)
 
 ### New features
 
