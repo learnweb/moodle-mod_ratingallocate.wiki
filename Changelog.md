@@ -1,3 +1,28 @@
+## v3.1-r1 (2016081600)
+
+### New features
+
+* Introduced the new name "Fair Allocation", since Ratingallocate was not really understandable.
+* The choices can now be created on a separate form. This enables future improvements, like sorting the choices.
+* Rating & Allocation Report does now use flexible_table. This enables future improvements, like search and sort.
+* Reengineered the workflow in the teacher view. In all different status of the activity the teacher gets hints, what he has to do next.
+* Csv-Export does now contain e-mail adresses
+
+### Minor changes
+
+* Marked publish date as estimated
+* Added an unselectable "Select choice" option to order strategy.
+* Delayed the default start date by one day, to allow creation of choices before the rating period starts.
+
+### Technichal features
+
+* Added travis support
+* Minor bug fixes
+* Some refactoring striving towards moodle coding guidelines.
+* Changed behat tests to you API calls (Moodle 3.1)
+
+___
+
 ## v3.0-r1 (2016012701)
 
 ### Technichal features
