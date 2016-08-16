@@ -14,7 +14,7 @@
 * Added an unselectable "Select choice" option to order strategy.
 * Delayed the default start date by one day, to allow creation of choices before the rating period starts.
 
-### Technichal features
+### Technical features
 
 * Added travis support
 * Minor bug fixes
@@ -25,7 +25,7 @@ ___
 
 ## v3.0-r1 (2016012701)
 
-### Technichal features
+### Technical features
 
 * Events define fields mappings in order to be correctly restored (according to MDL-46455).
 * Removed unused event data.
