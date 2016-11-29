@@ -1,3 +1,9 @@
+## v3.2-r1 (2016081600)
+
+### Minor changes
+
+Added a missing lang string.
+
 ## v3.1-r1 (2016081600)
 
 ### New features
