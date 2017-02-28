@@ -1,8 +1,13 @@
 ## v3.2-r1 (2016081600)
 
+### Bug fix
+
+* Manual Allocations, for choices a user has not rated in the first place, where not shown in the allocations table.
+
 ### Minor changes
 
-Added a missing lang string.
+* Added a missing lang string.
+* Fixed behat tests.
 
 ## v3.1-r1 (2016081600)
 
