@@ -1,4 +1,26 @@
-## v3.2-r1 (2016081600)
+## v3.3-r1 (2017050800)
+
+### Rework of "Ratings and Allocations Table" and the "Manual Allocations Form"
+
+* Both are based on table_sql.
+* Increased clarity and usability of both views.
+* Added pagination.
+* Added initial filters.
+* Added sorting functionality.
+* Ratingstable can be downloaded using moodle dataformats (csv, xlsx, ods, json, html).
+
+### New features
+
+* Students can delete their own rating.
+* Fixed the index.php listing all "Fair Allocation" instances within a course.
+* Within the order strategy teachers and students see a notification if too few choices exist. In this case students can not rate at all!
+* Changed the naming of Yes and No within the strategy to Accept and Deny.
+
+### Technical features
+
+* Fixed behat tests to work with new step definitions in Moodle 3.3.
+
+## v3.2-r1 (2017022700)
 
 ### Bug fix
 
