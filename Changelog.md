@@ -1,3 +1,15 @@
+## v3.4-r1 (2017102700)
+
+### Minor changes
+
+* Report links are now buttons to match the overall layout.
+* Minor language changes.
+
+### Technical features
+
+* Swtiched to new plugin-ci v2 for better travis build.
+
+
 ## v3.3-r1 (2017050800)
 
 ### Rework of "Ratings and Allocations Table" and the "Manual Allocations Form"
