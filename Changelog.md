@@ -1,3 +1,23 @@
+## v3.5-r1 (2018051300)
+
+### Privacy API
+
+* Added support for Privacy API
+
+### New features
+
+* It is now possible to define a default value for the strategies Yes-No, Yes-Maybe-No and Lickert.
+* Improved the distribution statistic.
+* The message API is now used instead of sending emails. (This could of course also result in an email)
+* Users with rating who could not be allocated are now getting informed about it.
+* Improved the current displayed status, highlighted the allocation of a user and added the explanation of the choice.
+
+### Minor changes
+
+* Minor language changes.
+
+Thanks to Ulm for many contributions!
+
 ## v3.4-r1 (2017102700)
 
 ### Minor changes
