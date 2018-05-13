@@ -16,7 +16,7 @@
 
 * Minor language changes.
 
-Thanks to Ulm for many contributions!
+Thanks to Ulm for multiple contributions!
 
 ## v3.4-r1 (2017102700)
 
