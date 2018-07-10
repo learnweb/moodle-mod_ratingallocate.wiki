@@ -1,3 +1,13 @@
+## v3.5-r2 (2018071000)
+
+### Privacy API
+
+* Bug fix when checking validity of contexts.
+
+### New features
+
+* New report table showing allocations only grouped by choice.
+
 ## v3.5-r1 (2018051300)
 
 ### Privacy API
