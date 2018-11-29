@@ -1,3 +1,17 @@
+## v3.6-r1 (2018112900)
+
+### Privacy API
+* Added additional privacy interfaces for Moodle 3.6
+* Removed privacy polyfill
+
+### Bug fix
+
+* Fixed loading default strategy option value from db within mod_form
+
+### Technical features
+* Fixed behat tests for Moodle 3.6
+* Removed YUI module and replaced functionality by $mform->hideIf
+
 ## v3.5-r2 (2018071000)
 
 ### Privacy API
