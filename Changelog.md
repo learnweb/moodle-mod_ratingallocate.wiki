@@ -1,3 +1,18 @@
+## v3.7-r1 (2019052900)
+
+### Security fixes
+* There were some security issues, which allowed unauthorized users to publish the allocation or create groups.
+* There were some security issues, which allowed unauthorized users to query the ratings and allocation of users (listing the userid, the numeric rating and the choiceid).
+
+### New feature
+* The plugin uses now http get requests as often as possible or redirects to get pages after a post request is processed. This way it is now in most cases possible to navigate through the plugin pages using the browsers back button.
+
+### Bug fixes
+* There was a problem with default ratings, which are lower than the max rating of all option strategies (Yes/No, Yes/Maybe/No, Lickert). In these cases, all ratings, which were higher than the default rating, were overriden by the default rating, if the user reviewed her rating.
+
+### Testing
+* Moving from hacky phpunit tests for the manual allocation form to behat tests.
+
 ## v3.6-r1 (2018112900)
 
 ### Privacy API
