@@ -1,3 +1,13 @@
+## v3.8-r1 (2019112100)
+
+### Technical
+* Log module events on module level instead of on course level.
+
+### Bug fixes
+* Fix give-points strategy: It is no longer possible to add negative points and (through this) give points above the maximum.
+* Set lastname as default sorting order of rating tables. With the previous almost random sorting order, some entries could appear on multiple pages, while others did not show up at all.
+* Distribution notifications were not sent out if some choices are not rated.
+
 ## v3.7-r1 (2019052900)
 
 ### Security fixes
