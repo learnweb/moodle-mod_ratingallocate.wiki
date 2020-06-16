@@ -1,3 +1,8 @@
+## v3.9-r1 (2020060500)
+
+### Technical
+* Modified to work with PHP 7.4 as well.
+
 ## v3.8-r1 (2019112100)
 
 ### Technical
