@@ -1,3 +1,14 @@
+## v3.9-r2 (2020111200)
+
+### Feature
+* Make user fields for downloads configurable - This only concerns additional user fields, i.e. everything except the
+name. First and last name are always exported (not configurable). E-Mail, userid, username, and idnumber are configurable.
+* Added for Moodle 3.10
+
+### Minor Fixes
+* Prevent Sorting of user column
+* Change Query to support SQL-Server 
+
 ## v3.9-r1 (2020060500)
 
 ### Technical
