@@ -1,4 +1,4 @@
-## v3.9-r2 (2020111200)
+## v3.10-r1 (2020111200)
 
 ### Feature
 * Make user fields for downloads configurable - This only concerns additional user fields, i.e. everything except the
